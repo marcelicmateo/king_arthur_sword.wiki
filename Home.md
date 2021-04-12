@@ -1,3 +1,3 @@
-# This wiki describes project details. 
+This wiki describes project details. 
 
 
